@@ -1,0 +1,40 @@
+10:10:06 budget windows: reset 1795949527, prior age 15, independent 40, allowed 40
+credit retries: 10 attempted, 8 acknowledged, 10/10 batched inputs in this group
+10:10:22 budget (App token, limit 15000): core 14340, graphql 9998, queue 10526, busy 40/40
+10:10:22 review disk: 38952 MB free, checkout budget 60
+10:10:22 budget windows: reset 1795949635, prior age 0, independent 32, allowed 32
+credit retries: 20 attempted, 13 acknowledged, 10/10 batched inputs in this group
+10:10:35 budget (App token, limit 15000): core 14335, graphql 9998, queue 10526, busy 29/40
+10:10:35 review disk: 38850 MB free, checkout budget 60
+10:10:36 budget pace: 23 calls/min, 44 min to reset, slots allowed 40
+10:10:36 budget windows: reset 1795949635, prior age 13, independent 40, allowed 40
+10:10:51 budget (App token, limit 15000): core 11950, graphql 10000, queue 10526, busy 40/40
+10:10:51 review disk: 38631 MB free, checkout budget 60
+10:10:51 budget pace: 288 calls/min, 42 min to reset, slots allowed 37
+10:10:51 budget windows: reset 1795949527, prior age 46, independent 37, allowed 37
+credit retries: 30 attempted, 18 acknowledged, 10/10 batched inputs in this group
+10:11:06 budget (App token, limit 15000): core 11911, graphql 10000, queue 10468, busy 37/40
+10:11:06 review disk: 38525 MB free, checkout budget 60
+10:11:06 budget pace: 194 calls/min, 42 min to reset, slots allowed 40
+10:11:06 budget windows: reset 1795949527, prior age 15, independent 40, allowed 40
+10:11:21 budget (App token, limit 15000): core 11889, graphql 10000, queue 10448, busy 40/40
+10:11:21 review disk: 38372 MB free, checkout budget 60
+10:11:22 budget pace: 158 calls/min, 41 min to reset, slots allowed 40
+10:11:22 budget windows: reset 1795949527, prior age 15, independent 40, allowed 40
+10:11:31 queue: dropped 1 superseded check runs, 10469 left
+10:11:36 budget (App token, limit 15000): core 11820, graphql 10000, queue 10448, busy 40/40
+10:11:36 review disk: 38307 MB free, checkout budget 60
+10:11:36 budget pace: 276 calls/min, 41 min to reset, slots allowed 40
+10:11:36 budget windows: reset 1795949527, prior age 15, independent 40, allowed 40
+10:11:51 budget (App token, limit 15000): core 14270, graphql 9997, queue 10447, busy 36/40
+10:11:51 review disk: 38250 MB free, checkout budget 60
+10:11:51 budget windows: reset 1795949635, prior age 0, independent 32, allowed 32
+10:12:05 budget (App token, limit 15000): core 11770, graphql 10000, queue 10447, busy 32/40
+10:12:05 review disk: 38146 MB free, checkout budget 60
+10:12:05 budget pace: 165 calls/min, 41 min to reset, slots allowed 40
+10:12:05 budget windows: reset 1795949527, prior age 29, independent 40, allowed 32
+10:12:21 budget (App token, limit 15000): core 11730, graphql 10000, queue 10442, busy 32/40
+10:12:21 review disk: 38053 MB free, checkout budget 60
+10:12:21 budget pace: 160 calls/min, 40 min to reset, slots allowed 40
+10:12:21 budget windows: reset 1795949527, prior age 16, independent 40, allowed 32
+10:12:34 pending: published {"items":8630,"prs":19823}
